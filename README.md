@@ -9,11 +9,13 @@ Ingen login, ingen installation, ingen reklamer. Alt, du skriver, bliver i din e
 
 ## Kom i gang
 
-1. Tryk på den grønne knap **Code** her på siden, og vælg **Download ZIP**.
-2. Pak filen ud.
-3. Dobbeltklik på `index.html`.
+1. **[Hent træneren her](https://github.com/timotheerm/konsistorium/archive/refs/heads/main.zip)**. Det er en ZIP-fil.
+2. Pak filen ud. På Windows: højreklik på den, og vælg **Udpak alle**. På Mac: dobbeltklik på den.
+3. Åbn den nye mappe, og dobbeltklik på `index.html`.
 
-Det virker også uden internet. Din fremgang ligger i din browser. Henter du en ny udgave eller skifter enhed, så gem den først som en fil under **Om**.
+**Aldrig brugt GitHub før?** Så følg [guiden trin for trin](GUIDE.md). Den viser også, hvordan du bruger hver del, gemmer din fremgang og får den nyeste udgave.
+
+Træneren bliver opdateret en gang imellem. Vil du beholde din fremgang, så tryk **Om** og **Gem fremgang som fil**, før du henter en ny udgave.
 
 ## Hvad kan den?
 

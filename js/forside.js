@@ -39,7 +39,10 @@
       ${App.kanGemme() ? '' : '<p class="advar">Din browser gemmer ikke lige nu. Det sker ofte i et privat vindue. Alt virker, men din fremgang forsvinder, når du lukker.</p>'}
       <p class="raekke"><button class="knap to" id="ud">Gem fremgang som fil</button><label class="knap to" for="ind">Hent fremgang fra fil</label><input type="file" id="ind" accept="application/json" class="skjult"><button class="link" id="nul">Slet alt</button></p>
       <p class="dus">Brug filen, når du skifter enhed eller browser, eller når du henter en ny udgave. Filen erstatter det, der ligger i forvejen.</p>
-      <h2>Brug den uden internet</h2><p>Hent mappen fra GitHub (Code, og så Download ZIP), pak den ud, og dobbeltklik på <code>index.html</code>. Der skal ikke installeres noget.</p>`;
+      <h2>Få den nyeste udgave</h2><p>Træneren bliver opdateret en gang imellem. Har du hentet den som ZIP, så gør sådan:</p>
+      <ol><li>Tryk <b>Gem fremgang som fil</b> her på siden.</li><li><a href="https://github.com/timotheerm/konsistorium/archive/refs/heads/main.zip">Hent den nye ZIP</a>, pak den ud, og åbn <code>index.html</code> i den nye mappe.</li><li>Er din fremgang der ikke, så tryk <b>Hent fremgang fra fil</b> under Om, og vælg filen.</li></ol>
+      <p><a href="https://github.com/timotheerm/konsistorium/blob/main/GUIDE.md" target="_blank" rel="noopener">Hele guiden, trin for trin</a></p>
+      <h2>Brug den uden internet</h2><p>Har du hentet mappen, virker den uden internet. Der skal ikke installeres noget.</p>`;
     $('#ud').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(data())], { type: 'application/json' })); a.download = 'eksamenstraener-fremgang.json'; a.click(); };
     $('#ind').onchange = async (e) => { try { App.udskift(JSON.parse(await e.target.files[0].text())); besked('Fremgangen er hentet'); } catch (f) { besked('Filen kunne ikke læses'); } };
     $('#nul').onclick = (e) => { if (e.target.dataset.ja) { App.nulstil(); besked('Alt er slettet'); App.vis(); } else { e.target.dataset.ja = 1; e.target.textContent = 'Tryk igen for at slette al fremgang'; } };

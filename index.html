@@ -43,5 +43,8 @@
 <script src="js/ai.js"></script>
 <script src="js/forside.js"></script>
 <script src="js/offline.js"></script>
+<script>
+if (typeof App === 'undefined') document.getElementById('side').innerHTML = '<h1>Pak ZIP-filen ud først</h1><p>Du har åbnet siden inde fra ZIP-filen, så resten af mappen mangler.</p><p><b>Windows:</b> Højreklik på ZIP-filen, vælg Udpak alle, og åbn index.html i den nye mappe.<br><b>Mac:</b> Dobbeltklik på ZIP-filen, og åbn index.html i den nye mappe.</p>';
+</script>
 </body>
 </html>
